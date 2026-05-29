@@ -1,0 +1,39 @@
+body{
+    background-color: #f5f5f5;
+}
+
+.exercise-title,
+.conclusion-title{
+    font-style: italic;
+    font-family: serif;
+    font-weight: bold;
+}
+
+.card-container{
+    border: 1px solid #ccc;
+    background-color: white;
+}
+
+.custom-card{
+    padding: 15px;
+    text-align: center;
+    border-radius: 3px;
+}
+
+.custom-card img{
+    width: 100%;
+    background-color: white;
+    padding: 10px;
+}
+
+.custom-card p{
+    margin-top: 10px;
+    color: black;
+}
+
+.conclusion-text{
+    font-size: 20px;
+    width: 90%;
+    margin: 30px auto;
+    line-height: 1.8;
+}
